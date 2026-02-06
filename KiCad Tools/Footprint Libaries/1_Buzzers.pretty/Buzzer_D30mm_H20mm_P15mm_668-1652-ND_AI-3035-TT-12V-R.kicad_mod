@@ -1,0 +1,158 @@
+(footprint "Buzzer_D30mm_H20mm_P15mm_668-1652-ND_AI-3035-TT-12V-R"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "BZ**"
+		(at -20 -16.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "01e42c87-e3d8-4b4a-a51a-3c96d292d262")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Buzzer_D30mm_H20mm_P15mm_668-1652-ND_AI-3035-TT-12V-R"
+		(at 0 15 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "9f0cfac3-fe2d-4be1-9b9f-89c1cd0a53d5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1c5376b1-23fb-4da6-8116-3d6569396dfa")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ab00f7af-5eee-4a05-bfb0-b84b7b61fafb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center 0 0)
+		(end 15.3 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "29b42038-3056-4741-971b-045af7d574b0")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 15.5 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "71ed77e4-8cc2-49bb-b7f7-a3dcf37b1a51")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "a17e31c4-3075-4a63-9093-e69d59269719")
+	)
+	(fp_text user "+"
+		(at -6.8 1.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "c2c674ff-9b8a-4de0-b0f8-74f2e4a434a1")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "+"
+		(at -2.6 1.5 0)
+		(unlocked yes)
+		(layer "B.SilkS")
+		(uuid "81315d59-0d25-4eac-bd20-5e8670c90033")
+		(effects
+			(font
+				(size 3 3)
+				(thickness 0.5)
+				(bold yes)
+			)
+			(justify left bottom mirror)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 16.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "7ded3571-0b73-43f5-a7f3-4664278d2701")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "e0d9bc89-5bfb-44a1-a719-f080307a695d")
+	)
+	(pad "2" thru_hole circle
+		(at 7.5 0)
+		(size 2 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d34a846f-43ba-4c70-ba99-187733df633f")
+	)
+	(embedded_fonts no)
+	(model "F:/KiCad Tools/3D Models/AI-3035-TT-12V-R.STEP"
+		(offset
+			(xyz 0 0 10)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
